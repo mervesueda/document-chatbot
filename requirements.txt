@@ -1,61 +1,24 @@
-# ============================================================
-# DOCUMENT CHATBOT - Requirements
-# Stack: FastAPI + LangChain + ChromaDB + Groq + Streamlit
-# Python 3.10+ önerilir
-# pip install -r requirements.txt
-# ============================================================
- 
-# --- Web Framework (Backend API) ---
 fastapi==0.111.0
 uvicorn[standard]==0.30.1
-python-multipart==0.0.9        # Dosya upload için
- 
-# --- HTTP & Async ---
+python-multipart==0.0.9
 httpx==0.27.0
- 
-# --- PDF Okuma ---
-pymupdf==1.24.5                # PyMuPDF → fitz; sayfa bazlı hızlı PDF okuyucu
- 
-# --- DOCX / DOC Okuma ---
-python-docx==1.1.2             # .docx desteği
-mammoth==1.8.0                 # .doc → html → metin dönüşümü
- 
-# --- TXT Encoding Tespiti ---
+pymupdf==1.24.5
+python-docx==1.1.2
+mammoth==1.8.0
 chardet==5.2.0
- 
-# --- AI Pipeline (LangChain) ---
 langchain==0.2.6
 langchain-core==0.2.11
-langchain-community==0.2.6     # ChromaDB loader, document utils
-langchain-groq==0.1.6          # Groq LLM entegrasyonu
- 
-# --- LLM: Groq ---
+langchain-community==0.2.6
+langchain-groq==0.1.6
 groq==0.9.0
- 
-# --- Embedding (HuggingFace - ücretsiz, offline, hızlı) ---
 langchain-huggingface==0.0.3
-sentence-transformers==3.0.1   # all-MiniLM-L6-v2 modeli (hafif, hızlı)
- 
-# --- Vector Database: ChromaDB ---
-chromadb==0.5.3
- 
-# --- Data Validation ---
+sentence-transformers==3.0.1
 pydantic==2.7.4
 pydantic-settings==2.3.4
- 
-# --- Environment Variables ---
 python-dotenv==1.0.1
- 
-# --- Numpy (embedding işlemleri için) ---
 numpy==1.26.4
- 
-# --- Logging ---
 loguru==0.7.2
- 
-# --- Frontend: Streamlit ---
 streamlit==1.36.0
-streamlit-chat==0.1.1          # Chat UI komponenti
- 
-# --- Test ---
 pytest==8.2.2
 pytest-asyncio==0.23.7
+chromadb==0.5.3
