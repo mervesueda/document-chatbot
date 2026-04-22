@@ -1,24 +1,61 @@
+# ============================================================
+# DOCUMENT CHATBOT - Requirements
+# Stack: FastAPI + LangChain + ChromaDB + Groq + Streamlit
+# Güncellenmiş versiyon — pip freeze'den temizlendi
+# pip install -r requirements.txt
+# ============================================================
+
+# --- PDF Okuma ---
+PyMuPDF==1.27.2.2
+
+# --- DOCX / DOC Okuma ---
+python-docx==1.2.0
+mammoth==1.12.0
+
+# --- TXT Encoding Tespiti ---
+chardet==7.4.3
+
+# --- Vector Database: ChromaDB ---
+chromadb==1.5.8
+
+# --- Logging ---
+loguru==0.7.3
+
+# --- Numpy ---
+numpy==2.4.4
+
+# --- Test ---
+pytest==9.0.3
+
+# --- HTTP ---
+requests==2.33.1
+httpx==0.27.0
+
+# --- Data ---
+pydantic==2.7.4
+pydantic-settings==2.3.4
+python-dotenv==1.0.1
+
+# --- Web Framework (Backend API) ---
 fastapi==0.111.0
 uvicorn[standard]==0.30.1
 python-multipart==0.0.9
-httpx==0.27.0
-pymupdf==1.24.5
-python-docx==1.1.2
-mammoth==1.8.0
-chardet==5.2.0
+
+# --- AI Pipeline (LangChain) ---
 langchain==0.2.6
 langchain-core==0.2.11
 langchain-community==0.2.6
 langchain-groq==0.1.6
-groq==0.9.0
 langchain-huggingface==0.0.3
+
+# --- LLM: Groq ---
+groq==0.9.0
+
+# --- Embedding ---
 sentence-transformers==3.0.1
-pydantic==2.7.4
-pydantic-settings==2.3.4
-python-dotenv==1.0.1
-numpy==1.26.4
-loguru==0.7.2
+
+# --- Frontend: Streamlit ---
 streamlit==1.36.0
-pytest==8.2.2
+
+# --- Async ---
 pytest-asyncio==0.23.7
-chromadb==0.5.3
